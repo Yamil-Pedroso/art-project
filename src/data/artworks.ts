@@ -453,6 +453,13 @@ const artworkRecords: ArtWorkProps[] = [
     markAsNew: true,
     publishedAt: "2026-12-22",
   },
+  {
+    id: 82,
+    imageUrl: imageAssets.conceptual2,
+    category: "Conceptual",
+    markAsNew: true,
+    publishedAt: "2026-12-24",
+  },
 ];
 
 const artworkCopy: Record<

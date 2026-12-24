@@ -140,6 +140,7 @@ import drawing26 from "./images/drawings/draw26.webp";
 import drawing27 from "./images/drawings/draw27.webp";
 import drawing28 from "./images/drawings/draw28.webp";
 import conceptual1 from "./images/conceptual/conceptual1.webp";
+import conceptual2 from "./images/conceptual/conceptual2.webp";
 
 // Portrait Collection
 import portrait1 from "./images/portrait/portrait1.webp";
@@ -253,6 +254,7 @@ const imageAssets: ImageAssets = {
   drawing27,
   drawing28,
   conceptual1,
+  conceptual2,
   portrait1,
   portrait2,
   portrait3,
